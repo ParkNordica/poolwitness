@@ -1,0 +1,300 @@
+{
+  "limits": {
+    "reserve_usd": 100000,
+    "trades_1h": 5,
+    "volume_1h_usd": 1000,
+    "difference_bps": 50,
+    "max_reference_age_s": 900
+  },
+  "assets": [
+    {
+      "symbol": "USDC",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "as_of": "2026-12-14T12:39:30+00:00",
+      "reference": 0.999718,
+      "reference_age_s": 171,
+      "reference_time": "2026-12-14T12:36:39+00:00",
+      "status": "WITHIN BAND",
+      "consensus": 0.9996370458386401,
+      "delta_bps": -0.8097699687303894,
+      "spread_bps": 2.0108319074574514,
+      "families": [
+        {
+          "name": "Orca",
+          "pools": 1,
+          "median": 0.9995365407352577
+        },
+        {
+          "name": "Raydium",
+          "pools": 11,
+          "median": 0.9997375509420225
+        }
+      ],
+      "rows": [
+        {
+          "pool": "2uFEGLtjzyHoGXqVsZb4HmM7RZre2pSUdtzKPMfUYibX",
+          "name": "UGR / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9997388829650624,
+          "trades_1h": 6,
+          "volume_1h_usd": 45120.9412683229,
+          "reserve_usd": 9965650349.7058
+        },
+        {
+          "pool": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+          "name": "MONERO / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9981831930811109,
+          "trades_1h": 6,
+          "volume_1h_usd": 45070.1301062279,
+          "reserve_usd": 5921187312.348
+        },
+        {
+          "pool": "Ga7ewswixYQFLjMUmH1wfwgD3hpuE3NRevaFKrFDtuqE",
+          "name": "FET / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9984051034434995,
+          "trades_1h": 6,
+          "volume_1h_usd": 45077.7265041694,
+          "reserve_usd": 3058751883.4716
+        },
+        {
+          "pool": "Ed4cBmmrF31qaGEMvh6RyKPc4bKguSSjKNYzpa65hCTT",
+          "name": "ANT / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9993371113389723,
+          "trades_1h": 6,
+          "volume_1h_usd": 45120.0024740725,
+          "reserve_usd": 2516133163.6344
+        },
+        {
+          "pool": "4xgvoc9bQv6L5o8pJMLWMkuDen5iMCdVktwrFCgkEcv",
+          "name": "BTW / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 1.0015239903328275,
+          "trades_1h": 7,
+          "volume_1h_usd": 45118.4078879318,
+          "reserve_usd": 2260476774.274
+        },
+        {
+          "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "name": "SOL / USDC",
+          "dex": "orca",
+          "family": "Orca",
+          "side": "quote_token",
+          "price": 0.9995365407352577,
+          "trades_1h": 2258,
+          "volume_1h_usd": 2109904.47240093,
+          "reserve_usd": 14201620.6254
+        },
+        {
+          "pool": "GKenH8qpjr169bL7xg6Nkn8RHQtCkNCdgL2SqHpA9y5h",
+          "name": "LIT / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9997375509420225,
+          "trades_1h": 6,
+          "volume_1h_usd": 45124.937505605,
+          "reserve_usd": 1415787362.3824
+        },
+        {
+          "pool": "GNGpjcZLCT5M3EJmd1bqdKX4C4FW3jysbGR3B8ifdRJv",
+          "name": "STELLAR / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 1.0002515222491715,
+          "trades_1h": 6,
+          "volume_1h_usd": 45182.3669440911,
+          "reserve_usd": 1237415741.3945
+        },
+        {
+          "pool": "HDdzxRsXdfPapJgW2Wjxn6YhEb2PJ3zU97zgpKhc1FBd",
+          "name": "SKYAI / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9991898101195894,
+          "trades_1h": 6,
+          "volume_1h_usd": 45094.3535757208,
+          "reserve_usd": 1639200948.6427
+        },
+        {
+          "pool": "HMJMEdQZnXmxYmSkV63vSbksyvgS7fgpQwk9ZHMnLRVg",
+          "name": "HYPE / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.998385170335012,
+          "trades_1h": 6,
+          "volume_1h_usd": 45079.3849364821,
+          "reserve_usd": 1226021171.9906
+        },
+        {
+          "pool": "35aFe6FhR7CnbLJE5ma8c93YJ2pkrURCTYv2GvVTAack",
+          "name": "Solana / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 1.0001270995487057,
+          "trades_1h": 6,
+          "volume_1h_usd": 45213.4429134781,
+          "reserve_usd": 1562488599.4426
+        },
+        {
+          "pool": "5gyLAtHijjg5Dzu9u47vHNn9YYdac2xsQqWA9ySJUQ9R",
+          "name": "MONERO / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 0.9997661728687052,
+          "trades_1h": 6,
+          "volume_1h_usd": 45148.7794908339,
+          "reserve_usd": 1014727259.1373
+        }
+      ],
+      "excluded": {
+        "too few trades": 8
+      },
+      "total": 20,
+      "pool_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/pools",
+      "market_url": "https://api.coingecko.com/api/v3/simple/price?ids=usd-coin%2Csolana&vs_currencies=usd&include_last_updated_at=true"
+    },
+    {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "as_of": "2026-12-14T12:39:30+00:00",
+      "reference": 57.17,
+      "reference_age_s": 171,
+      "reference_time": "2026-12-14T12:36:39+00:00",
+      "status": "WITHIN BAND",
+      "consensus": 57.149212381841245,
+      "delta_bps": -3.6361060274192614,
+      "spread_bps": 19.228875157789773,
+      "families": [
+        {
+          "name": "Meteora",
+          "pools": 1,
+          "median": 57.2570405066
+        },
+        {
+          "name": "Orca",
+          "pools": 4,
+          "median": 57.147148999574355
+        },
+        {
+          "name": "Raydium",
+          "pools": 3,
+          "median": 57.149212381841245
+        }
+      ],
+      "rows": [
+        {
+          "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "name": "SOL / USDC",
+          "dex": "orca",
+          "family": "Orca",
+          "side": "base_token",
+          "price": 57.1492123818,
+          "trades_1h": 2257,
+          "volume_1h_usd": 2109879.73387154,
+          "reserve_usd": 14201612.1572
+        },
+        {
+          "pool": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+          "name": "SOL / USDC",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "base_token",
+          "price": 57.1492123818,
+          "trades_1h": 1436,
+          "volume_1h_usd": 432714.715405608,
+          "reserve_usd": 4974683.0495
+        },
+        {
+          "pool": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+          "name": "SOL / USDC",
+          "dex": "meteora",
+          "family": "Meteora",
+          "side": "base_token",
+          "price": 57.2570405066,
+          "trades_1h": 350,
+          "volume_1h_usd": 328656.203178372,
+          "reserve_usd": 2427907.0022
+        },
+        {
+          "pool": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+          "name": "SOL / USDC",
+          "dex": "raydium",
+          "family": "Raydium",
+          "side": "base_token",
+          "price": 57.1495105561,
+          "trades_1h": 1811,
+          "volume_1h_usd": 70289.7508723813,
+          "reserve_usd": 9325771.2431
+        },
+        {
+          "pool": "9BgPuSaw7JSbQHsKifKFUgJXCwbmRxiwNothvTvzKF9M",
+          "name": "BCAT / SOL",
+          "dex": "raydium-clmm",
+          "family": "Raydium",
+          "side": "quote_token",
+          "price": 57.149212381841245,
+          "trades_1h": 16,
+          "volume_1h_usd": 868977.350998793,
+          "reserve_usd": 11671613.3784
+        },
+        {
+          "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+          "name": "WETH / SOL",
+          "dex": "orca",
+          "family": "Orca",
+          "side": "quote_token",
+          "price": 57.0384941772157,
+          "trades_1h": 259,
+          "volume_1h_usd": 105348.479554963,
+          "reserve_usd": 2782532.1922
+        },
+        {
+          "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+          "name": "ZEC / SOL",
+          "dex": "orca",
+          "family": "Orca",
+          "side": "quote_token",
+          "price": 57.14508561734871,
+          "trades_1h": 160,
+          "volume_1h_usd": 73438.310880224,
+          "reserve_usd": 2793972.9571
+        },
+        {
+          "pool": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+          "name": "WBTC / SOL",
+          "dex": "orca",
+          "family": "Orca",
+          "side": "quote_token",
+          "price": 57.15159274533437,
+          "trades_1h": 4120,
+          "volume_1h_usd": 231225.988165419,
+          "reserve_usd": 1474849.2563
+        }
+      ],
+      "excluded": {
+        "too few trades": 12
+      },
+      "total": 20,
+      "pool_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools",
+      "market_url": "https://api.coingecko.com/api/v3/simple/price?ids=usd-coin%2Csolana&vs_currencies=usd&include_last_updated_at=true"
+    }
+  ]
+}
